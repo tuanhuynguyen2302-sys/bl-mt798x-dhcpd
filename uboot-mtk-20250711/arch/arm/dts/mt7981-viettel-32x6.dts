@@ -106,13 +106,13 @@
 	dma_ext;
 	ipm_design;
 	support_quad;
-	tick_dly = <2>;
+	tick_dly = <0>;
 	sample_sel = <0>;
 
 	spi_nand@0 {
 		compatible = "spi-nand";
 		reg = <0>;
-		spi-max-frequency = <52000000>;
+		spi-max-frequency = <20000000>;
 	};
 };
 
